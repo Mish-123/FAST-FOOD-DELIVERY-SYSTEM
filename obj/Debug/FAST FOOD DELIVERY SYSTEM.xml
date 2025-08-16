@@ -1,0 +1,736 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+FAST FOOD DELIVERY SYSTEM
+</name>
+</assembly>
+<members>
+<member name="T:FINAL_PROJECT.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.back1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.back11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.bear">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.bucket">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.bucket_with_icecream">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.doubledown_burger">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f10">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f111">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f12">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f121">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f13">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f14">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f141">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f15">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f151">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f16">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f17">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f20">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f21">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f23">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f24">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f241">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f25">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f26">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f261">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f28">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f29">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f31">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f311">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f32">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f33">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f34">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f36">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f4">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f5">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f6">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f61">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f7">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f8">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f81">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f9">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.f91">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food10">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food11">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food111">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food4">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food5">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food51">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food7">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food71">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food8">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food9">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food91">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.food92">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.home">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.home2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.kfc_nuggets">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.log6">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.logo2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.lumchdeal3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.menu">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.order3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.otherdeal1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.otherdeal2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.phome2">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.snack4">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.trans">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.wp9888494_kfc_chicken_wallpapers">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.wp9888494_kfc_chicken_wallpapers1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.wp9888495_kfc_chicken_wallpapers">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:FINAL_PROJECT.My.Resources.Resources.wp9888529_kfc_chicken_wallpapers">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.DELIVERIESDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.LOGINDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MEMBERDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MENUITEMSDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.REGISTRATIONDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.STAFFDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.DELIVERIESRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.LOGINRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MEMBERRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MENUITEMSRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.REGISTRATIONRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.STAFFRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.DELIVERIESRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.LOGINRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MEMBERRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.MENUITEMSRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.REGISTRATIONRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet.STAFFRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.DELIVERIESTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.LOGINTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.MEMBERTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.MENUITEMSTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.REGISTRATIONTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.STAFFTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(FINAL_PROJECT.DELIVERIESDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(FINAL_PROJECT.DELIVERIESDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(FINAL_PROJECT.DELIVERIESDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.UpdateAll(FINAL_PROJECT.DELIVERIESDataSet)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.DELIVERIESDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.LOGINDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MEMBERDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MENUITEMSDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.REGISTRATIONDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.STAFFDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.DELIVERIESRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.LOGINRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MEMBERRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MENUITEMSRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.REGISTRATIONRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.STAFFRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.DELIVERIESRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.LOGINRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MEMBERRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.MENUITEMSRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.REGISTRATIONRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1.STAFFRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.DELIVERIESTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.LOGINTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.MEMBERTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.MENUITEMSTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.REGISTRATIONTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.STAFFTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(FINAL_PROJECT.DELIVERIESDataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(FINAL_PROJECT.DELIVERIESDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(FINAL_PROJECT.DELIVERIESDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.UpdateAll(FINAL_PROJECT.DELIVERIESDataSet1)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:FINAL_PROJECT.DELIVERIESDataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+</members>
+</doc>
